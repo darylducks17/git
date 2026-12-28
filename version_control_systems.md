@@ -32,91 +32,13 @@
 
 ## How changes move in Git
 
-```drawio width=727
-<mxfile>
-  <diagram id="lK2hjrRaggFIu5YtDTUO" name="Page-1">
-    <mxGraphModel dx="899" dy="916" grid="1" gridSize="10" guides="1" tooltips="0" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
-      <root>
-        <mxCell id="_S8eMo8ylAHS20a1Yu8U-0" />
-        <mxCell id="_S8eMo8ylAHS20a1Yu8U-1" parent="_S8eMo8ylAHS20a1Yu8U-0" />
-        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;flowchart LR\n    A[Working Directory \n    (Uncommited File)] --&gt; B[Staging/Index\n    (Tracked File)] --&gt; C[Git Local Repo \n    (Committed File)] --&gt; D[GitHub Repo \n    (Remote File)]&quot;,&#xa;  &quot;config&quot;: null&#xa;}" id="MfG5D6IRNrwEE1fq7dbP-0">
-          <mxCell connectable="0" parent="_S8eMo8ylAHS20a1Yu8U-1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
-            <mxGeometry as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="Working Directory&#xa;(Uncommited File)" mermaidId="n:A" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Working Directory&#xa;(Uncommited File)" id="_S8eMo8ylAHS20a1Yu8U-2">
-          <mxCell parent="MfG5D6IRNrwEE1fq7dbP-0" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
-            <mxGeometry height="73" width="194" x="-32" y="10" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="Staging/Index&#xa;(Tracked File)" mermaidId="n:B" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Staging/Index&#xa;(Tracked File)" id="_S8eMo8ylAHS20a1Yu8U-3">
-          <mxCell parent="MfG5D6IRNrwEE1fq7dbP-0" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
-            <mxGeometry height="73" width="159" x="233" y="10" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="Git Local Repo&#xa;(Committed File)" mermaidId="n:C" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="Git Local Repo&#xa;(Committed File)" id="_S8eMo8ylAHS20a1Yu8U-4">
-          <mxCell parent="MfG5D6IRNrwEE1fq7dbP-0" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
-            <mxGeometry height="73" width="183" x="463" y="10" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="GitHub Repo&#xa;(Remote File)" mermaidId="n:D" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" mermaidBaseValue="GitHub Repo&#xa;(Remote File)" id="_S8eMo8ylAHS20a1Yu8U-5">
-          <mxCell parent="MfG5D6IRNrwEE1fq7dbP-0" style="html=1;whiteSpace=wrap;strokeWidth=1;fillColor=light-dark(#ECECFF,#1f2020);strokeColor=light-dark(#9370DB,#cccccc);fontColor=light-dark(#333333,#cccccc);fontFamily=Trebuchet MS,Verdana,Arial,sans-serif;fontSize=16;" vertex="1">
-            <mxGeometry height="73" width="157" x="735" y="10" as="geometry" />
-          </mxCell>
-        </UserObject>
-        <UserObject label="add" mermaidId="e:A-&gt;B#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=1;exitY=0.51;entryX=0;entryY=0.51;" mermaidBaseValue="" id="_S8eMo8ylAHS20a1Yu8U-6">
-          <mxCell edge="1" parent="MfG5D6IRNrwEE1fq7dbP-0" source="_S8eMo8ylAHS20a1Yu8U-2" style="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=1;exitY=0.51;entryX=0;entryY=0.51;" target="_S8eMo8ylAHS20a1Yu8U-3">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <UserObject label="" mermaidId="e:B-&gt;C#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=1;exitY=0.51;entryX=0;entryY=0.51;" mermaidBaseValue="" id="_S8eMo8ylAHS20a1Yu8U-7">
-          <mxCell edge="1" parent="MfG5D6IRNrwEE1fq7dbP-0" style="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);" target="_S8eMo8ylAHS20a1Yu8U-4">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points" />
-              <mxPoint x="392" y="41.91" as="sourcePoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <mxCell id="jch8oofR5kdE_jP178nP-4" connectable="0" parent="_S8eMo8ylAHS20a1Yu8U-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="commit" vertex="1">
-          <mxGeometry relative="1" x="-0.2676" y="-2" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <UserObject label="" mermaidId="e:C-&gt;D#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=1;exitY=0.51;entryX=0;entryY=0.51;" mermaidBaseValue="" id="_S8eMo8ylAHS20a1Yu8U-8">
-          <mxCell edge="1" parent="MfG5D6IRNrwEE1fq7dbP-0" source="_S8eMo8ylAHS20a1Yu8U-4" style="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=1;exitY=0.51;entryX=0;entryY=0.51;labelPlacement=auto;" target="_S8eMo8ylAHS20a1Yu8U-5">
-            <mxGeometry relative="1" as="geometry">
-              <Array as="points" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <mxCell id="jch8oofR5kdE_jP178nP-1" connectable="0" parent="_S8eMo8ylAHS20a1Yu8U-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="push" vertex="1">
-          <mxGeometry relative="1" x="0.0108" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
-        <UserObject label="" mermaidId="e:C-&gt;D#0" mermaidBaseStyle="curved=1;startArrow=none;endArrow=block;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=1;exitY=0.51;entryX=0;entryY=0.51;" mermaidBaseValue="" id="jch8oofR5kdE_jP178nP-0">
-          <mxCell edge="1" parent="MfG5D6IRNrwEE1fq7dbP-0" source="_S8eMo8ylAHS20a1Yu8U-4" style="curved=1;startArrow=classic;endArrow=none;endSize=7;strokeColor=light-dark(#333333,#cccccc);exitX=1.007;exitY=0.787;entryX=0.007;entryY=0.774;startFill=1;endFill=0;entryDx=0;entryDy=0;entryPerimeter=0;exitDx=0;exitDy=0;exitPerimeter=0;" target="_S8eMo8ylAHS20a1Yu8U-5">
-            <mxGeometry relative="1" x="-0.497" as="geometry">
-              <Array as="points" />
-              <mxPoint x="646" y="65" as="sourcePoint" />
-              <mxPoint x="696" y="65" as="targetPoint" />
-            </mxGeometry>
-          </mxCell>
-        </UserObject>
-        <mxCell id="jch8oofR5kdE_jP178nP-2" connectable="0" parent="jch8oofR5kdE_jP178nP-0" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="clone/pull" vertex="1">
-          <mxGeometry relative="1" x="-0.4069" y="-5" as="geometry">
-            <mxPoint x="17" y="2" as="offset" />
-          </mxGeometry>
-        </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
-</mxfile>
-
+```mermaid
+flowchart LR
+  A["Working Directory<br/>(Uncommitted File)"] -->|add| B["Staging / Index<br/>(Staged File)"]
+  B -->|commit| C["Git Local Repo<br/>(Committed File)"]
+  C -->|push| D["GitHub Repo<br/>(Remote File)"]
+  D -->|clone / pull| C
 ```
-
 ## Glossary
 
 - **Repository (repo)** – the project folder plus its complete history of changes, stored in a hidden `.git` folder
